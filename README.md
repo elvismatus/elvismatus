@@ -1,25 +1,31 @@
-# Hi, I'm Elvis Matus
+<a href="https://elvis-matus.kiglo.net"><picture><source media="(max-width: 640px)" srcset="assets/header-mobile.svg"><img src="assets/header.svg" alt="Hi, I'm Elvis Matus. Tech Lead &amp; Senior Software Engineer" width="100%"></picture></a>
 
 Tech lead and senior software engineer from Nicaragua, with over 8 years building software remotely for companies in Spain and Colombia. I am growing into the AI Solutions Architect role.
 
-**Portfolio:** [elvis-matus.kiglo.net](https://elvis-matus.kiglo.net)
+<a href="https://elvis-matus.kiglo.net"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/portfolio.svg"><img src="assets/light/portfolio.svg" alt="Portfolio" height="46"></picture></a> <a href="https://www.linkedin.com/in/elvis-matus"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/linkedin.svg"><img src="assets/light/linkedin.svg" alt="LinkedIn" height="46"></picture></a> <a href="mailto:ematus.dev@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/email.svg"><img src="assets/light/email.svg" alt="Email" height="46"></picture></a>
 
-### What I do now
+### 🧭 What I do now
 
 I lead the technical side of an AI-powered SaaS platform for public procurement, and own its document analysis engine: LLMs, RAG, evaluation, and MCP on AWS.
 
-### Some results
+### 📈 Some results
 
 - A complete product taken from functional definition to production in about seven months. I built its backend and worked on its web and mobile apps together with the frontend developer.
 - An AI engine split into independent services. New algorithms run alongside the current ones and are compared before clients get them.
 - A reusable base application that became 60+ web platforms.
 
-### What I work with
+### 🧰 What I work with
 
-| Level | |
-|---|---|
-| Advanced | Technical leadership, software architecture, PHP / Laravel, REST API design, MySQL, JavaScript, Vue / Nuxt |
-| In production | LLM, RAG, MCP, AI agents, Python / FastAPI, C# / .NET, Symfony, React, TypeScript, PostgreSQL, SQL Server, Redis, AWS, Docker, CI/CD |
-| Basic | Go, Flutter, Terraform, Azure |
+**Advanced**
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/technical-leadership.svg"><img src="assets/light/technical-leadership.svg" alt="Technical leadership" height="38"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/software-architecture.svg"><img src="assets/light/software-architecture.svg" alt="Software architecture" height="38"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/php.svg"><img src="assets/light/php.svg" alt="PHP" height="38"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/laravel.svg"><img src="assets/light/laravel.svg" alt="Laravel" height="38"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/rest-api-design.svg"><img src="assets/light/rest-api-design.svg" alt="REST API design" height="38"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/mysql.svg"><img src="assets/light/mysql.svg" alt="MySQL" height="38"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/javascript.svg"><img src="assets/light/javascript.svg" alt="JavaScript" height="38"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/vue.svg"><img src="assets/light/vue.svg" alt="Vue" height="38"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/nuxt.svg"><img src="assets/light/nuxt.svg" alt="Nuxt" height="38"></picture>
+
+**In production**
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/llm.svg"><img src="assets/light/llm.svg" alt="LLM" height="38"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/rag.svg"><img src="assets/light/rag.svg" alt="RAG" height="38"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/mcp.svg"><img src="assets/light/mcp.svg" alt="MCP" height="38"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/ai-agents.svg"><img src="assets/light/ai-agents.svg" alt="AI agents" height="38"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/python.svg"><img src="assets/light/python.svg" alt="Python" height="38"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/fastapi.svg"><img src="assets/light/fastapi.svg" alt="FastAPI" height="38"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/c-sharp.svg"><img src="assets/light/c-sharp.svg" alt="C#" height="38"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/dotnet.svg"><img src="assets/light/dotnet.svg" alt=".NET" height="38"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/symfony.svg"><img src="assets/light/symfony.svg" alt="Symfony" height="38"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/react.svg"><img src="assets/light/react.svg" alt="React" height="38"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/typescript.svg"><img src="assets/light/typescript.svg" alt="TypeScript" height="38"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/postgresql.svg"><img src="assets/light/postgresql.svg" alt="PostgreSQL" height="38"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/sql-server.svg"><img src="assets/light/sql-server.svg" alt="SQL Server" height="38"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/redis.svg"><img src="assets/light/redis.svg" alt="Redis" height="38"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/aws.svg"><img src="assets/light/aws.svg" alt="AWS" height="38"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/docker.svg"><img src="assets/light/docker.svg" alt="Docker" height="38"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/ci-cd.svg"><img src="assets/light/ci-cd.svg" alt="CI/CD" height="38"></picture>
+
+**Basic**
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/go.svg"><img src="assets/light/go.svg" alt="Go" height="38"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/flutter.svg"><img src="assets/light/flutter.svg" alt="Flutter" height="38"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/terraform.svg"><img src="assets/light/terraform.svg" alt="Terraform" height="38"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/azure.svg"><img src="assets/light/azure.svg" alt="Azure" height="38"></picture>
 
 Most of my work lives in private repositories. The best way to reach me is [LinkedIn](https://www.linkedin.com/in/elvis-matus) or [email](mailto:ematus.dev@gmail.com).
